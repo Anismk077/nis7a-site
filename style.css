@@ -94,7 +94,7 @@ h1 em{font-style:normal;color:var(--a);display:inline-block;transform:rotate(-2d
 .truc-txt p{max-width:30em}
 .truc h3{font-size:clamp(26px,3vw,36px);font-weight:900}
 .shot{max-width:560px;justify-self:center;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
-.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .mini article{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:24px;transition:transform .2s,border-color .2s,background .4s}
 .mini article:hover{transform:translateY(-4px) rotate(-.6deg);border-color:var(--a)}
 .mini p{font-size:15px}
