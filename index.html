@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIS7A · le lecteur vidéo pour la Thor</title>
+<meta name="description" content="NIS7A : lecteur vidéo Android pour l'AYN Thor. La vidéo en haut, la télécommande en bas, sous-titres anglais + français, reprise là où tu t'es arrêté.">
+<meta property="og:title" content="NIS7A · le lecteur vidéo pour la Thor">
+<meta property="og:description" content="La vidéo en haut. La télécommande en bas. Et rien d'autre.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111'/%3E%3Cpath d='M9 8h15l-9 17' stroke='%23ff2e2e' stroke-width='4' fill='none' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body data-look="sang">
+
+<header class="top">
+  <a class="logo" href="#">NIS<span>7</span>A</a>
+  <nav>
+    <a href="#console">Les deux écrans</a>
+    <a href="#trucs">Ce qu'elle fait</a>
+    <a href="#installer">Installer</a>
+  </nav>
+  <a class="btn btn-small" href="nis7a.apk" download>Télécharger</a>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-txt">
+    <p class="kicker">Pour l'AYN Thor · Android</p>
+    <h1>La vidéo en haut.<br>La télécommande en bas.<br><em>Et rien d'autre.</em></h1>
+    <p class="lead">NIS7A est un lecteur vidéo fait pour les deux écrans de la Thor. Ton épisode prend tout l'écran du haut, sans un bouton par-dessus. Tu pilotes tout depuis l'écran du bas.</p>
+    <div class="cta">
+      <a class="btn" href="nis7a.apk" download>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+        Télécharger l'APK
+      </a>
+      <span class="meta" id="apk-meta">Version 4.2 · gratuit · sans pub · sans compte</span>
+    </div>
+  </div>
+
+  <!-- la Thor, dessinée en CSS -->
+  <div class="thor" id="console" aria-label="Dessin de la console : la vidéo en haut, la télécommande en bas">
+    <div class="thor-top">
+      <div class="screen screen-top">
+        <div class="fake-video">
+          <div class="sun"></div><div class="hill h1"></div><div class="hill h2"></div>
+        </div>
+        <div class="subs">
+          <span class="en">I'm not lost. I'm exploring.</span>
+          <span class="fr">Je suis pas perdu. J'explore.</span>
+        </div>
+      </div>
+    </div>
+    <div class="hinge"></div>
+    <div class="thor-bottom">
+      <div class="stick l"></div>
+      <div class="screen screen-bottom">
+        <div class="r-title"><b>Ma série</b><small>S2 · Épisode 7</small></div>
+        <div class="r-bar"><i></i></div>
+        <div class="r-btns">
+          <span class="ic">⏮</span><span class="ic">↺</span>
+          <span class="play"><i></i><i></i></span>
+          <span class="ic">↻</span><span class="ic">⏭</span>
+        </div>
+        <div class="r-tiles"><span>Sous-titres<br><small>EN + FR</small></span><span>Épisodes<br><small>7 / 10</small></span><span>Vitesse<br><small>×1</small></span></div>
+      </div>
+      <div class="stick r"></div>
+    </div>
+  </div>
+</section>
+
+<section class="ruban" aria-hidden="true">
+  <div>Sous-titres EN + FR ✦ On reprend ? ✦ Volume jusqu'à 150 % ✦ Épisode suivant ✦ 5 looks ✦ Zéro pub ✦ Sous-titres EN + FR ✦ On reprend ? ✦ Volume jusqu'à 150 % ✦ Épisode suivant ✦ 5 looks ✦ Zéro pub ✦</div>
+</section>
+
+<section class="trucs" id="trucs">
+  <h2>Ce qu'elle fait <span>(et bien)</span></h2>
+
+  <article class="truc big">
+    <div class="truc-txt">
+      <span class="num">01</span>
+      <h3>Une télécommande, pas un lecteur coincé dans un coin</h3>
+      <p>Lecture, pause, ±10 secondes, épisode d'avant ou d'après, vitesse : tout est sur l'écran du bas, avec de gros boutons qu'on trouve sans regarder. L'écran du haut reste propre.</p>
+    </div>
+    <figure class="shot"><img src="img/telecommande.png" alt="La télécommande de NIS7A sur l'écran du bas" loading="lazy" width="1240" height="1080"></figure>
+  </article>
+
+  <article class="truc rev">
+    <div class="truc-txt">
+      <span class="num">02</span>
+      <h3>Anglais et français en même temps</h3>
+      <p>Mets les deux sous-titres l'un sous l'autre : l'anglais en blanc, le français juste en dessous. Pratique pour apprendre en regardant. Un dossier de sous-titres pour toute la série suffit, chaque fichier retrouve son épisode tout seul.</p>
+    </div>
+    <figure class="shot"><img src="img/soustitres.png" alt="Le panneau des sous-titres : aucun, anglais, français, ou les deux" loading="lazy" width="1240" height="1080"></figure>
+  </article>
+
+  <div class="mini">
+    <article>
+      <span class="num">03</span>
+      <h3>« On reprend ? »</h3>
+      <p>Tu fermes, tu reviens trois jours plus tard : l'épisode t'attend à la bonne seconde sur l'accueil.</p>
+    </article>
+    <article>
+      <span class="num">04</span>
+      <h3>Volume jusqu'à 150 %</h3>
+      <p>Une barre de volume sur la télécommande. Après 100 %, elle change de couleur et pousse le son des vidéos enregistrées trop bas.</p>
+    </article>
+    <article>
+      <span class="num">05</span>
+      <h3>Épisode suivant</h3>
+      <p>Fin d'épisode, petit compte à rebours, et ça enchaîne. Tu peux annuler si c'est l'heure de dormir (ça ne l'est jamais).</p>
+    </article>
+    <article>
+      <span class="num">06</span>
+      <h3>Tes dossiers, bien rangés</h3>
+      <p>Séries, animes, films : NIS7A lit tes dossiers, trouve les affiches et range tout en rayons. Rien n'est envoyé nulle part.</p>
+    </article>
+  </div>
+</section>
+
+<section class="looks" id="looks">
+  <div class="looks-txt">
+    <span class="num">07</span>
+    <h2>Cinq looks.<br>Essaie-les ici.</h2>
+    <p>Dans l'appli, l'onglet « Looks » change toutes les couleurs. Clique pour voir ce que ça donne sur cette page.</p>
+    <div class="swatches" role="radiogroup" aria-label="Choisir un look">
+      <button data-l="sang" aria-pressed="true"><i style="--a:#ff2e2e;--b:#ff9a90"></i><b>Rouge Sang</b><small>L'original. En plus méchant.</small></button>
+      <button data-l="slime"><i style="--a:#b6ff3b;--b:#ff4fd8"></i><b>Slime</b><small>Vert fluo, ça colle aux doigts.</small></button>
+      <button data-l="minuit"><i style="--a:#5fe3ea;--b:#9d8cff"></i><b>Minuit</b><small>Pour les marathons à 3 h du mat'.</small></button>
+      <button data-l="lave"><i style="--a:#ff7a1a;--b:#ffcc55"></i><b>Lave</b><small>La console chauffe déjà assez.</small></button>
+      <button data-l="fantome"><i style="--a:#f2f2f2;--b:#8fffc4"></i><b>Fantôme</b><small>Tout pâle, rien à cacher.</small></button>
+    </div>
+  </div>
+  <figure class="shot tilt"><img src="img/looks.png" alt="L'onglet Looks de NIS7A avec les cinq thèmes" loading="lazy" width="1240" height="1080"></figure>
+</section>
+
+<section class="installer" id="installer">
+  <h2>Installer en 1 minute</h2>
+  <ol>
+    <li><b>Télécharge l'APK</b> depuis la Thor (ou sur un PC, puis copie-le sur la console).</li>
+    <li><b>Ouvre le fichier.</b> Android demande d'autoriser l'installation depuis ton navigateur ou ton gestionnaire de fichiers : accepte pour cette fois.</li>
+    <li><b>Lance NIS7A</b>, choisis le dossier où sont tes vidéos. C'est tout.</li>
+  </ol>
+  <p class="note">Pour mettre à jour, installe le nouvel APK par-dessus : tes reprises et tes réglages sont gardés.</p>
+  <a class="btn" href="nis7a.apk" download>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+    Télécharger l'APK
+  </a>
+</section>
+
+<section class="faq">
+  <h2>Questions</h2>
+  <details><summary>Ça marche sur un autre téléphone que la Thor ?</summary><p>Elle s'installe sur Android, mais elle est pensée pour les deux écrans de la Thor : c'est là qu'elle est vraiment chez elle.</p></details>
+  <details><summary>Elle trouve les films toute seule ?</summary><p>Non : NIS7A lit les vidéos qui sont déjà sur ta console. Elle ne télécharge rien et ne propose aucun contenu.</p></details>
+  <details><summary>Pourquoi Android me prévient avant d'installer ?</summary><p>Parce que l'appli ne vient pas du Play Store. C'est normal pour un APK téléchargé sur un site : l'avertissement apparaît pour toutes les applis installées comme ça.</p></details>
+  <details><summary>Quels formats de vidéos et de sous-titres ?</summary><p>Les vidéos courantes comme le MP4 et le MKV, et les sous-titres .srt et .vtt.</p></details>
+</section>
+
+</main>
+
+<footer>
+  <span class="logo">NIS<span>7</span>A</span>
+  <p>Fait par Anis, pour regarder ses séries tranquille sur la Thor.<br>AYN et Thor sont des marques de leurs propriétaires. NIS7A n'est pas une appli officielle AYN.</p>
+</footer>
+
+<script>
+  const b = document.body, btns = document.querySelectorAll('.swatches button');
+  btns.forEach(x => x.addEventListener('click', () => {
+    b.dataset.look = x.dataset.l;
+    btns.forEach(y => y.setAttribute('aria-pressed', y === x));
+  }));
+</script>
+</body>
+</html>
